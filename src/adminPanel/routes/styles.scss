@@ -1,0 +1,184 @@
+// @use "../../config/variables.scss" as varibales;
+.AdminRoutes-container {
+  height: 100%;
+  width: 100%;
+  background: #fff;
+}
+.AdminRoutes-layout {
+  min-height: 100vh;
+  background-color: #c1c1c125;
+}
+.AdminRoutes-Sider {
+  overflow: auto !important;
+  height: 100vh !important;
+  position: fixed !important;
+  z-index: 1000 !important;
+  background-color: #fff !important;
+  border-right: 2px solid #f1f1f1 !important;
+  &::-webkit-scrollbar {
+    width: 7px;
+  }
+
+  /* Track */
+  &::-webkit-scrollbar-track {
+    background: #f1f1f1;
+  }
+
+  /* Handle */
+  &::-webkit-scrollbar-thumb {
+    border-radius: 10px;
+    background: #dddcdc;
+  }
+
+  /* Handle on hover */
+  &::-webkit-scrollbar-thumb:hover {
+    background: #c4c4c4;
+  }
+}
+.AdminRoutes-sideBar {
+  height: 100vh;
+  display: flex;
+  background-color: rgba(255, 255, 255, 0.734);
+  flex-wrap: nowrap;
+  flex-direction: column;
+  // background-image: linear-gradient(
+  //   to bottom,
+  //   rgba(255, 233, 171, 0.734),
+  //   rgba(255, 248, 230, 0.097)
+  // );
+}
+
+.AdminRoutes-sideBarBox1 {
+  min-height: 80px !important;
+  border-bottom: 2px solid green;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  img {
+    height: 60px;
+    width: 60px;
+    object-fit: contain;
+  }
+}
+
+.AdminRoutes-Header {
+  min-height: 80px;
+  border-bottom: 2px solid green;
+  background-color: rgba(255, 255, 255, 0.734);
+  // background-image: linear-gradient(
+  //   to bottom,
+  //   rgba(255, 233, 171, 0.734),
+  //   rgba(255, 248, 230, 0.097)
+  // );
+  width: 100%;
+}
+
+.AdminRoutes-HeaderBox {
+  width: 100%;
+  height: 100%;
+  display: flex;
+  flex-direction: row;
+  @media screen and (max-width: 576px) {
+    flex-direction: column;
+  }
+}
+
+.AdminRoutes-sideBarItem {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  height: 80px;
+  padding: 10px 0;
+  border-bottom: 1px solid rgba(218, 218, 218, 0.293);
+  color: gray;
+  &:hover {
+    background-color: #f4f0e2;
+    color: green;
+  }
+}
+.nav-active {
+  background-color: #cbf4c2;
+  color: green;
+}
+
+.AdminRoutes-sideBartxt1 {
+  font-size: 14px;
+  margin-top: 5px;
+  color: #000;
+  font-weight: 600;
+}
+
+.AdminRoutes-Headertxt1 {
+  font-size: 20px;
+  color: green;
+}
+
+.AdminRoutes-HeaderBox2 {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  border-left: 2px solid green;
+  padding-left: 10px;
+  height: 100%;
+  @media screen and (max-width: 576px) {
+    padding: 0px;
+    border: none;
+  }
+}
+
+.AdminRoutes-Headertxt2 {
+  font-size: 15px;
+  @media screen and (max-width: 576px) {
+    display: none;
+  }
+}
+
+.AdminRoutes-Headertxt3 {
+  color: green;
+}
+
+.AdminRoutes-HeaderTimeBox {
+  font-size: 20px;
+  border-left: 2px solid green;
+  padding-left: 10px;
+  padding-right: 10px;
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 150px;
+  @media screen and (max-width: 576px) {
+    justify-content: start;
+    border: none;
+    padding: 0px;
+  }
+}
+
+.AdminRoutes-PageHeader {
+  border-bottom: 1px solid green;
+  padding-bottom: 10px;
+  @media screen and (min-width: 992px) {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+  }
+}
+.PageHeaderCover {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  margin-top: 10px;
+  @media screen and (min-width: 576px) {
+    flex-direction: row;
+  }
+}
+
+.AdminRoutes-PageHeadertxt1 {
+  font-size: 20px;
+}
+.AdminRoutes-PageHeadertxt2 {
+  font-size: 14px;
+  color: gray;
+}
